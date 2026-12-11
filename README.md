@@ -1,20 +1,38 @@
+<!--
+  Design baseado nos repositórios favoritados (@M100-ROSE):
+  card SVG (DhritiVaz), seções numeradas + badges dark/light (Sharann-del),
+  <details>/WidgetBox/contador/troféu (DIMFLIX), widget de discos (arkk200/record-rotate)
+  e banner/alertas (browser-use/jev-ultrafast).
+-->
+
+<div align="center">
+  <img src="./assets/card.svg" width="680" alt="Kaike Guerlinguer — projetos, trajetória e stack" />
+</div>
+
 <h1 align="center">Olá, eu sou o Kaike Guerlinguer 👋</h1>
 
 <p align="center">
   <b>Estudante de Desenvolvimento de Sistemas</b> • Ponta Grossa, PR 🇧🇷
 </p>
 
-<p align="center">
-  Kaike Raphael Machado Guerlinguer
-</p>
+<p align="center">Kaike Raphael Machado Guerlinguer</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=560&lines=Programando+desde+os+9+anos;Desenvolvimento+web,+hardware+e+visão+computacional;Astronomia,+matemática,+física+e+química;Escrevo+o+blog+M-1000" alt="Texto animado" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Programando+desde+os+9+anos;Desenvolvimento+web,+hardware+e+visão+computacional;Astronomia,+matemática,+física+e+química;Escrevo+o+blog+M-1000" alt="Texto animado" />
 </p>
+
+<div align="center">
+  <a href="https://github.com/M100-ROSE"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GITHUB-0d1117?style=flat-square&amp;logo=github&amp;logoColor=ffffff"/><img src="https://img.shields.io/badge/GITHUB-ffffff?style=flat-square&amp;logo=github&amp;logoColor=000000" alt="GitHub"/></picture></a>
+  <a href="mailto:kaikeguerlinguer@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/EMAIL-0d1117?style=flat-square&amp;logo=gmail&amp;logoColor=ffffff"/><img src="https://img.shields.io/badge/EMAIL-ffffff?style=flat-square&amp;logo=gmail&amp;logoColor=000000" alt="Email"/></picture></a>
+  <img src="https://img.shields.io/badge/BLOG%20M--1000-58A6FF?style=flat-square" alt="Blog M-1000" />
+</div>
+
+> [!NOTE]
+> Programo **desde os 9 anos** e **domino front-end, back-end, bancos de dados, APIs, segurança, filas, nuvem/DevOps e frameworks** — da estrutura da tela ao servidor. Meu objetivo agora é a **primeira oportunidade profissional em TI**.
 
 ---
 
-## 🙋‍♂️ Sobre mim
+## 01 — 🙋‍♂️ Sobre mim
 
 - 👋 Sou o **Kaike Guerlinguer**, tenho **15 anos** e moro em **Ponta Grossa, PR**
 - 💻 Programo **desde os 9 anos** — já são **6 anos** de prática, curiosidade e projetos
@@ -29,15 +47,30 @@
 - 🌎 Idiomas: **Português (nativo)**
 - 📫 Como me encontrar: [kaikeguerlinguer@gmail.com](mailto:kaikeguerlinguer@gmail.com)
 
+```ts
+const kaike = {
+  nome: "Kaike Guerlinguer",
+  idade: 15,
+  cidade: "Ponta Grossa, PR",
+  programandoDesdeOs: 9,
+  curso: "Técnico em Desenvolvimento de Sistemas",
+  stack: ["React", "Next.js", "TypeScript", "Node.js", "Python", "Java", "C", "C++"],
+  hardware: ["ESP32", "Sensores", "Arduino"],
+  visaoComputacional: ["OpenCV", "MediaPipe"],
+  interesses: ["Astronomia", "Matemática", "Física", "Química", "Música", "Filmes & Séries"],
+  objetivo: "primeira oportunidade profissional em TI",
+};
+```
+
 > Curioso por natureza, gosto de entender como as coisas funcionam e transformar ideias em projetos que possam realmente ser utilizados. Nem tudo funciona de primeira — e é tentando descobrir por que algo não funciona que acontece o maior aprendizado.
 
-## 🗓️ Trajetória
+## 02 — 🗓️ Trajetória
 
 - **Aos 9 anos** — comecei a programar, movido pela curiosidade de entender como as coisas funcionam por dentro
 - **Hoje, aos 15 anos** — curso o Técnico em Desenvolvimento de Sistemas, desenvolvo projetos web (front-end e back-end), hardware com ESP32/sensores e visão computacional, e mantenho meu blog de estudos, o **M-1000**
 - **2028** — conclusão prevista do Ensino Médio integrado ao Curso Técnico em Desenvolvimento de Sistemas
 
-## 🛠️ Tecnologias
+## 03 — 🛠️ Tecnologias
 
 Domino as tecnologias abaixo, organizadas em cinco frentes — do navegador ao servidor:
 
@@ -56,7 +89,8 @@ Domino as tecnologias abaixo, organizadas em cinco frentes — do navegador ao s
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-### 1. Linguagens
+<details open>
+<summary><h3>1. Linguagens</h3></summary>
 
 **Para Web (Frontend e Backend):**
 
@@ -83,7 +117,10 @@ Domino as tecnologias abaixo, organizadas em cinco frentes — do navegador ao s
 - C / C++ — sistemas, games, performance
 - Lua — games e automação
 
-### 2. Tecnologias Front-end
+</details>
+
+<details open>
+<summary><h3>2. Tecnologias Front-end</h3></summary>
 
 As tecnologias que você vê na tela, no navegador:
 
@@ -119,7 +156,10 @@ As tecnologias que você vê na tela, no navegador:
 - Acessibilidade (ARIA)
 - Responsividade (Mobile First)
 
-### 3. Tecnologias Back-end
+</details>
+
+<details open>
+<summary><h3>3. Tecnologias Back-end</h3></summary>
 
 As tecnologias que rodam no servidor e cuidam dos dados, login e regras de negócio:
 
@@ -168,7 +208,10 @@ As tecnologias que rodam no servidor e cuidam dos dados, login e regras de negó
 - Vercel / Netlify
 - Kubernetes
 
-### 4. Frameworks Front-end
+</details>
+
+<details open>
+<summary><h3>4. Frameworks Front-end</h3></summary>
 
 - React
 - Next.js (baseado em React)
@@ -189,7 +232,10 @@ As tecnologias que rodam no servidor e cuidam dos dados, login e regras de negó
 - Material UI
 - shadcn/ui
 
-### 5. Frameworks Back-end
+</details>
+
+<details open>
+<summary><h3>5. Frameworks Back-end</h3></summary>
 
 **JavaScript / TypeScript:**
 
@@ -233,6 +279,8 @@ As tecnologias que rodam no servidor e cuidam dos dados, login e regras de negó
 - Axum
 - Actix Web
 
+</details>
+
 ### Hardware e visão computacional
 
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
@@ -249,7 +297,7 @@ Também trabalho com **sensores** (ESP32) e **MediaPipe**, junto com OpenCV, em 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-## 🚀 Projetos
+## 04 — 🚀 Projetos
 
 - 🔭 **M-1000** — meu blog/caderno pessoal, feito com Astro e TypeScript, onde registro o que aprendo sobre astronomia, matemática, física, química, música e filmes & séries, com fórmulas escritas com calma e sem pular etapas
 - 🛸 **Drone com ESP32** — drone controlado por ESP32, com integração de sensores para navegação e estabilidade, explorando hardware e programação embarcada *(em desenvolvimento)*
@@ -258,7 +306,7 @@ Também trabalho com **sensores** (ESP32) e **MediaPipe**, junto com OpenCV, em 
 - 📚 [POO](https://github.com/kaikeguerlinguer/POO) — exercícios e estudos de Programação Orientada a Objetos em TypeScript *(na minha conta antiga, [@kaikeguerlinguer](https://github.com/kaikeguerlinguer))*
 - 📝 [atividades-cesar](https://github.com/kaikeguerlinguer/atividades-cesar) — atividades dos estudos *(na conta [@kaikeguerlinguer](https://github.com/kaikeguerlinguer))*
 
-## 🧭 Áreas em que atuo
+## 05 — 🧭 Áreas em que atuo
 
 - 🌐 **Desenvolvimento web full-stack** — do front-end (React, Next.js, Astro, Tailwind) ao back-end (Node.js, APIs REST/GraphQL, bancos de dados, autenticação e deploy)
 - 📡 **Hardware e sistemas embarcados** — ESP32, sensores, Arduino, C/C++ e programação embarcada
@@ -272,11 +320,21 @@ Também trabalho com **sensores** (ESP32) e **MediaPipe**, junto com OpenCV, em 
 - 🎵 **Música** — discos inteiros atravessam sessões de cálculo e de código
 - 🎬 **Filmes & séries** — ficção científica como desculpa para pensar em relatividade, viagens no tempo e o que significa ser curioso
 
-## 🤝 Vamos conversar sobre
+<p align="center">
+  <img src="https://record-rotate.arkk200.workers.dev/?width=900&amp;title=on&amp;albums=Daft%20Punk%3ADiscovery%2CRadiohead%3AKid%20A%2CRadiohead%3AIn%20Rainbows%2CDaft%20Punk%3ARandom%20Access%20Memories%2CBeyonc%C3%A9%3ABeyonc%C3%A9" width="700" alt="Álbuns que marcaram a era digital" />
+</p>
 
-Desenvolvimento web, hardware com ESP32, visão computacional, astronomia e ciência em geral — ou sobre o seu próximo projeto. É só me chamar no e-mail abaixo 👇
+<p align="center"><i>Álbuns que marcaram a era digital — tema do meu blog M-1000 🎵</i></p>
 
-## 📊 Estatísticas do GitHub
+## 06 — 📊 Estatísticas
+
+<div align="center">
+  <img src="https://visitcount.itsvg.in/api?id=M100-ROSE&amp;label=Profile%20Views&amp;color=12&amp;icon=5&amp;pretty=true" alt="Visualizações do perfil" />
+</div>
+
+<p align="center">
+  <a href="https://github.com/Jurredr/github-widgetbox"><img src="https://github-widgetbox.vercel.app/api/profile?username=M100-ROSE&amp;data=followers,repositories,stars,commits&amp;theme=dark" alt="GitHub WidgetBox" /></a>
+</p>
 
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=M100-ROSE&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
@@ -287,7 +345,17 @@ Desenvolvimento web, hardware com ESP32, visão computacional, astronomia e ciê
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=M100-ROSE&theme=radical&hide_border=false" alt="Sequência de contribuições" />
 </p>
 
-## 📫 Contato
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=M100-ROSE&amp;bg_color=00000000&amp;color=58A6FF&amp;line=58A6FF&amp;point=FF7B72&amp;area_color=58A6FF&amp;area=true&amp;hide_border=true&amp;custom_title=Estat%C3%ADsticas%20de%20atividade" width="97%" alt="Gráfico de atividade de contribuições" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=M100-ROSE&amp;column=6&amp;theme=nord&amp;margin-w=15&amp;margin-h=15&amp;no-bg=true" alt="Troféus do GitHub" />
+</p>
+
+## 07 — 📫 Contato
+
+Vamos conversar sobre desenvolvimento web, hardware com ESP32, visão computacional, astronomia e ciência em geral — ou sobre o seu próximo projeto. É só me chamar 👇
 
 <p align="left">
   <a href="mailto:kaikeguerlinguer@gmail.com" target="_blank">
