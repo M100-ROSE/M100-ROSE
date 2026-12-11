@@ -1,32 +1,45 @@
-<h1 align="center">Olá, eu sou o Kaike Raphael Machado Guerlinguer 👋</h1>
+<h1 align="center">Olá, eu sou o Kaike Guerlinguer 👋</h1>
 
 <p align="center">
   <b>Estudante de Desenvolvimento de Sistemas</b> • Ponta Grossa, PR 🇧🇷
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=560&lines=Desenvolvimento+web,+hardware+e+visão+computacional;Astronomia,+matemática,+física+e+química;Escrevo+o+blog+M-1000" alt="Texto animado" />
+  Kaike Raphael Machado Guerlinguer
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=560&lines=Programando+desde+os+9+anos;Desenvolvimento+web,+hardware+e+visão+computacional;Astronomia,+matemática,+física+e+química;Escrevo+o+blog+M-1000" alt="Texto animado" />
 </p>
 
 ---
 
 ## 🙋‍♂️ Sobre mim
 
+- 👋 Sou o **Kaike Guerlinguer**, tenho **15 anos** e moro em **Ponta Grossa, PR**
+- 💻 Programo **desde os 9 anos** — já são **6 anos** de prática, curiosidade e projetos
 - 🎓 Estudante do **Ensino Médio integrado ao Curso Técnico em Desenvolvimento de Sistemas** — Colégio Estadual Presidente Kennedy, conclusão prevista para **2028**
 - 💻 No desenvolvimento web, trabalho com **HTML, CSS, JavaScript, TypeScript, React, Next.js e Node.js** (e **Astro** no meu blog)
-- 🧭 Estou expandindo meu repertório além do front-end: back-end, bancos de dados, APIs, nuvem/DevOps e novos frameworks — meu roteiro completo está na seção **Tecnologias** abaixo
+- 🧑‍💻 **Domino tudo o que está na lista de tecnologias abaixo**: linguagens, front-end, back-end, bancos de dados, APIs, segurança/autenticação, filas, nuvem/DevOps e frameworks — do navegador ao servidor
 - 🔧 Também estudo **C, C++, Java e Python**, o que me permite experimentar diferentes formas de resolver problemas
 - 📡 Tenho interesse em **hardware e interação com o mundo real**: projetos com **ESP32 e sensores**
 - 👁️ Venho explorando **visão computacional com OpenCV e MediaPipe**, unindo programação e percepção visual
 - 🔭 Escrevo o **M-1000**, meu caderno pessoal de estudos sobre astronomia, matemática, física e química — além de música, filmes e séries
 - 🎯 Meu objetivo é continuar evoluindo na área de tecnologia e conquistar minha **primeira oportunidade profissional em TI**
+- 🌎 Idiomas: **Português (nativo)**
 - 📫 Como me encontrar: [kaikeguerlinguer@gmail.com](mailto:kaikeguerlinguer@gmail.com)
 
 > Curioso por natureza, gosto de entender como as coisas funcionam e transformar ideias em projetos que possam realmente ser utilizados. Nem tudo funciona de primeira — e é tentando descobrir por que algo não funciona que acontece o maior aprendizado.
 
+## 🗓️ Trajetória
+
+- **Aos 9 anos** — comecei a programar, movido pela curiosidade de entender como as coisas funcionam por dentro
+- **Hoje, aos 15 anos** — curso o Técnico em Desenvolvimento de Sistemas, desenvolvo projetos web (front-end e back-end), hardware com ESP32/sensores e visão computacional, e mantenho meu blog de estudos, o **M-1000**
+- **2028** — conclusão prevista do Ensino Médio integrado ao Curso Técnico em Desenvolvimento de Sistemas
+
 ## 🛠️ Tecnologias
 
-Organizo meu aprendizado em cinco frentes — do que já uso nos meus projetos ao meu roteiro de estudos:
+Domino as tecnologias abaixo, organizadas em cinco frentes — do navegador ao servidor:
 
 **Nos meus projetos atuais:**
 
@@ -245,6 +258,24 @@ Também trabalho com **sensores** (ESP32) e **MediaPipe**, junto com OpenCV, em 
 - 📚 [POO](https://github.com/kaikeguerlinguer/POO) — exercícios e estudos de Programação Orientada a Objetos em TypeScript *(na minha conta antiga, [@kaikeguerlinguer](https://github.com/kaikeguerlinguer))*
 - 📝 [atividades-cesar](https://github.com/kaikeguerlinguer/atividades-cesar) — atividades dos estudos *(na conta [@kaikeguerlinguer](https://github.com/kaikeguerlinguer))*
 
+## 🧭 Áreas em que atuo
+
+- 🌐 **Desenvolvimento web full-stack** — do front-end (React, Next.js, Astro, Tailwind) ao back-end (Node.js, APIs REST/GraphQL, bancos de dados, autenticação e deploy)
+- 📡 **Hardware e sistemas embarcados** — ESP32, sensores, Arduino, C/C++ e programação embarcada
+- 👁️ **Visão computacional** — OpenCV e MediaPipe com Python, unindo código e mundo real
+- ✍️ **Conteúdo de ciência** — escrevo o M-1000 explicando astronomia, matemática, física e química com calma, sem pular etapas
+
+## 🌱 Fora do código
+
+- 🔭 **Astronomia** — olhar para cima e perceber o céu como uma máquina enorme e antiga funcionando na nossa frente
+- 🧮 **Matemática, física e química** — as exatas por trás de tudo, estudadas com a mesma curiosidade com que observo constelações
+- 🎵 **Música** — discos inteiros atravessam sessões de cálculo e de código
+- 🎬 **Filmes & séries** — ficção científica como desculpa para pensar em relatividade, viagens no tempo e o que significa ser curioso
+
+## 🤝 Vamos conversar sobre
+
+Desenvolvimento web, hardware com ESP32, visão computacional, astronomia e ciência em geral — ou sobre o seu próximo projeto. É só me chamar no e-mail abaixo 👇
+
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
@@ -275,4 +306,8 @@ Também trabalho com **sensores** (ESP32) e **MediaPipe**, junto com OpenCV, em 
 
 <p align="center">
   <i>"Escrevo como quem estuda: tentando, errando, voltando atrás e explicando do jeito que eu gostaria que alguém tivesse me explicado."</i>
+</p>
+
+<p align="center">
+  <b>Kaike Guerlinguer</b> • @M100-ROSE
 </p>
