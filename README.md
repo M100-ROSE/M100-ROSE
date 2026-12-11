@@ -1,12 +1,15 @@
 <!--
   Design baseado nos repositórios favoritados (@M100-ROSE):
   card SVG (DhritiVaz), seções numeradas + badges dark/light (Sharann-del),
-  <details>/WidgetBox/contador/troféu (DIMFLIX), widget de discos (arkk200/record-rotate)
+  <details>/WidgetBox/contador/gráfico-de-contribuições (DIMFLIX), widget de discos (arkk200/record-rotate)
   e banner/alertas (browser-use/jev-ultrafast).
 -->
 
 <div align="center">
-  <img src="./assets/card.svg" width="680" alt="Kaike Guerlinguer — projetos, trajetória e stack" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dark.svg" />
+    <img src="./assets/card.svg" width="680" alt="Kaike Guerlinguer — projetos, trajetória e stack" />
+  </picture>
 </div>
 
 <h1 align="center">Olá, eu sou o Kaike Guerlinguer 👋</h1>
@@ -18,7 +21,7 @@
 <p align="center">Kaike Raphael Machado Guerlinguer</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Programando+desde+os+9+anos;Desenvolvimento+web,+hardware+e+visão+computacional;Astronomia,+matemática,+física+e+química;Escrevo+o+blog+M-1000" alt="Texto animado" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Programando+desde+os+9+anos;Desenvolvimento+web,+hardware+e+vis%C3%A3o+computacional;Astronomia,+matem%C3%A1tica,+f%C3%ADsica+e+qu%C3%ADmica;Escrevo+o+blog+M-1000" alt="Texto animado" />
 </p>
 
 <div align="center">
@@ -66,9 +69,11 @@ const kaike = {
 
 ## 02 — 🗓️ Trajetória
 
-- **Aos 9 anos** — comecei a programar, movido pela curiosidade de entender como as coisas funcionam por dentro
-- **Hoje, aos 15 anos** — curso o Técnico em Desenvolvimento de Sistemas, desenvolvo projetos web (front-end e back-end), hardware com ESP32/sensores e visão computacional, e mantenho meu blog de estudos, o **M-1000**
-- **2028** — conclusão prevista do Ensino Médio integrado ao Curso Técnico em Desenvolvimento de Sistemas
+| Quando | O quê |
+|:--|:--|
+| **Aos 9 anos** | Comecei a programar, movido pela curiosidade de entender como as coisas funcionam por dentro |
+| **Hoje, aos 15 anos** | Curso o Técnico em Desenvolvimento de Sistemas, desenvolvo projetos web (front-end e back-end), hardware com ESP32/sensores e visão computacional, e mantenho meu blog de estudos, o **M-1000** |
+| **2028** | Conclusão prevista do Ensino Médio integrado ao Curso Técnico em Desenvolvimento de Sistemas |
 
 ## 03 — 🛠️ Tecnologias
 
@@ -299,12 +304,14 @@ Também trabalho com **sensores** (ESP32) e **MediaPipe**, junto com OpenCV, em 
 
 ## 04 — 🚀 Projetos
 
-- 🔭 **M-1000** — meu blog/caderno pessoal, feito com Astro e TypeScript, onde registro o que aprendo sobre astronomia, matemática, física, química, música e filmes & séries, com fórmulas escritas com calma e sem pular etapas
-- 🛸 **Drone com ESP32** — drone controlado por ESP32, com integração de sensores para navegação e estabilidade, explorando hardware e programação embarcada *(em desenvolvimento)*
-- 👁️ **Visão computacional com OpenCV** — experimentos de detecção e percepção visual com Python, OpenCV e MediaPipe, unindo programação e interação com o mundo real
-- 💼 **Portfólio pessoal** — meu site pessoal em React, TypeScript e Next.js, apresentando meus projetos e habilidades
-- 📚 [POO](https://github.com/kaikeguerlinguer/POO) — exercícios e estudos de Programação Orientada a Objetos em TypeScript *(na minha conta antiga, [@kaikeguerlinguer](https://github.com/kaikeguerlinguer))*
-- 📝 [atividades-cesar](https://github.com/kaikeguerlinguer/atividades-cesar) — atividades dos estudos *(na conta [@kaikeguerlinguer](https://github.com/kaikeguerlinguer))*
+| Projeto | Descrição | Tecnologias |
+|:--|:--|:--|
+| 🔭 **M-1000** | Blog/caderno pessoal onde registro o que aprendo sobre astronomia, matemática, física, química, música e filmes & séries — com fórmulas escritas com calma, sem pular etapas | Astro · TypeScript |
+| 🛸 **Drone com ESP32** | Drone controlado por ESP32, com sensores para navegação e estabilidade, explorando hardware e programação embarcada *(em desenvolvimento)* | ESP32 · Sensores · C++ |
+| 👁️ **Visão computacional com OpenCV** | Experimentos de detecção e percepção visual com Python, OpenCV e MediaPipe, unindo programação e interação com o mundo real | Python · OpenCV · MediaPipe |
+| 💼 **Portfólio pessoal** | Meu site pessoal apresentando meus projetos e habilidades | React · TypeScript · Next.js |
+| 📚 **[POO](https://github.com/kaikeguerlinguer/POO)** | Exercícios e estudos de Programação Orientada a Objetos *(na minha conta antiga, [@kaikeguerlinguer](https://github.com/kaikeguerlinguer))* | TypeScript |
+| 📝 **[atividades-cesar](https://github.com/kaikeguerlinguer/atividades-cesar)** | Atividades dos estudos *(na conta [@kaikeguerlinguer](https://github.com/kaikeguerlinguer))* | — |
 
 ## 05 — 🧭 Áreas em que atuo
 
@@ -329,7 +336,7 @@ Também trabalho com **sensores** (ESP32) e **MediaPipe**, junto com OpenCV, em 
 ## 06 — 📊 Estatísticas
 
 <div align="center">
-  <img src="https://visitcount.itsvg.in/api?id=M100-ROSE&amp;label=Profile%20Views&amp;color=12&amp;icon=5&amp;pretty=true" alt="Visualizações do perfil" />
+  <img src="https://komarev.com/ghpvc/?username=M100-ROSE&amp;label=Profile%20views&amp;color=58A6FF&amp;style=flat-square" alt="Visualizações do perfil" />
 </div>
 
 <p align="center">
@@ -346,11 +353,7 @@ Também trabalho com **sensores** (ESP32) e **MediaPipe**, junto com OpenCV, em 
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=M100-ROSE&amp;bg_color=00000000&amp;color=58A6FF&amp;line=58A6FF&amp;point=FF7B72&amp;area_color=58A6FF&amp;area=true&amp;hide_border=true&amp;custom_title=Estat%C3%ADsticas%20de%20atividade" width="97%" alt="Gráfico de atividade de contribuições" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=M100-ROSE&amp;column=6&amp;theme=nord&amp;margin-w=15&amp;margin-h=15&amp;no-bg=true" alt="Troféus do GitHub" />
+  <img src="https://ghchart.rshah.org/58A6FF/M100-ROSE" width="97%" alt="Gráfico de contribuições" />
 </p>
 
 ## 07 — 📫 Contato

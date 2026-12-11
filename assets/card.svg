@@ -1,9 +1,6 @@
 <svg viewBox="0 0 680 610" xmlns="http://www.w3.org/2000/svg" font-family="'SF Mono', 'Fira Code', 'Cascadia Code', monospace">
 <style>
 :root { --bg: #ffffff; --bg1: #f6f8fa; --border: #d0d7de; --text: #1f2328; --muted: #656d76; --tag-bg: #f6f8fa; --tag-border: #d0d7de; }
-@media (prefers-color-scheme: dark) {
-:root { --bg: #0d1117; --bg1: #161b22; --border: #30363d; --text: #e6edf3; --muted: #8b949e; --tag-bg: #161b22; --tag-border: #30363d; }
-}
 </style>
 
 <rect width="680" height="610" fill="var(--bg)"/>
