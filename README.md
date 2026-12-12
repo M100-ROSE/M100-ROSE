@@ -1,47 +1,28 @@
 <!--
-  Design baseado nos repositórios favoritados (@M100-ROSE):
-  card SVG (DhritiVaz), seções numeradas + badges dark/light (Sharann-del),
-  <details>/WidgetBox/contador/gráfico-de-contribuições (DIMFLIX), widget de discos (arkk200/record-rotate)
-  e banner/alertas (browser-use/jev-ultrafast).
+  Design inspirado nos repositórios favoritados (@M100-ROSE):
+  seções numeradas (Sharann-del), <details>/WidgetBox/contador (DIMFLIX),
+  widget de discos (arkk200/record-rotate) e tabelas (browser-use/jev-ultrafast).
 -->
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dark.svg" />
-    <img src="./assets/card.svg" width="680" alt="Kaike Guerlinguer — projetos, trajetória e stack" />
-  </picture>
-</div>
+# Kaike Guerlinguer
 
-<h1 align="center">Olá, eu sou o Kaike Guerlinguer 👋</h1>
+*Estudante de Desenvolvimento de Sistemas — Ponta Grossa, Paraná*
 
-<p align="center">
-  <b>Estudante de Desenvolvimento de Sistemas</b> • Ponta Grossa, PR 🇧🇷
-</p>
+Sou o Kaike, tenho 15 anos e estudo no Colégio Estadual Presidente Kennedy, onde faço o Ensino Médio integrado ao curso técnico. Comecei a programar aos nove anos, por curiosidade, e continuo movido por ela: entender como as coisas funcionam, seja um circuito com ESP32, uma página web ou uma equação de física.
 
-<p align="center">Kaike Raphael Machado Guerlinguer</p>
+Fora do técnico, escrevo o **M-1000**, um caderno pessoal onde anoto o que estudo sobre astronomia, matemática, física e química — e também o que ouço e assisto pelo caminho, de discos de música a filmes de ficção científica.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Programando+desde+os+9+anos;Desenvolvimento+web,+hardware+e+vis%C3%A3o+computacional;Astronomia,+matem%C3%A1tica,+f%C3%ADsica+e+qu%C3%ADmica;Escrevo+o+blog+M-1000" alt="Texto animado" />
-</p>
-
-<div align="center">
-  <a href="https://github.com/M100-ROSE"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GITHUB-0d1117?style=flat-square&amp;logo=github&amp;logoColor=ffffff"/><img src="https://img.shields.io/badge/GITHUB-ffffff?style=flat-square&amp;logo=github&amp;logoColor=000000" alt="GitHub"/></picture></a>
-  <a href="mailto:kaikeguerlinguer@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/EMAIL-0d1117?style=flat-square&amp;logo=gmail&amp;logoColor=ffffff"/><img src="https://img.shields.io/badge/EMAIL-ffffff?style=flat-square&amp;logo=gmail&amp;logoColor=000000" alt="Email"/></picture></a>
-  <img src="https://img.shields.io/badge/BLOG%20M--1000-58A6FF?style=flat-square" alt="Blog M-1000" />
-</div>
-
-> [!NOTE]
-> Programo **desde os 9 anos** e **domino front-end, back-end, bancos de dados, APIs, segurança, filas, nuvem/DevOps e frameworks** — da estrutura da tela ao servidor. Meu objetivo agora é a **primeira oportunidade profissional em TI**.
+*E-mail: [kaikeguerlinguer@gmail.com](mailto:kaikeguerlinguer@gmail.com) · GitHub: [@M100-ROSE](https://github.com/M100-ROSE)*
 
 ---
 
 ## 01 — 🙋‍♂️ Sobre mim
 
 - 👋 Sou o **Kaike Guerlinguer**, tenho **15 anos** e moro em **Ponta Grossa, PR**
-- 💻 Programo **desde os 9 anos** — já são **6 anos** de prática, curiosidade e projetos
+- 💻 Programo desde os 9 anos, por curiosidade
 - 🎓 Estudante do **Ensino Médio integrado ao Curso Técnico em Desenvolvimento de Sistemas** — Colégio Estadual Presidente Kennedy, conclusão prevista para **2028**
 - 💻 No desenvolvimento web, trabalho com **HTML, CSS, JavaScript, TypeScript, React, Next.js e Node.js** (e **Astro** no meu blog)
-- 🧑‍💻 **Domino tudo o que está na lista de tecnologias abaixo**: linguagens, front-end, back-end, bancos de dados, APIs, segurança/autenticação, filas, nuvem/DevOps e frameworks — do navegador ao servidor
+- 🧑‍💻 Tenho domínio das tecnologias listadas abaixo — front-end, back-end, bancos de dados, APIs, nuvem/DevOps e frameworks
 - 🔧 Também estudo **C, C++, Java e Python**, o que me permite experimentar diferentes formas de resolver problemas
 - 📡 Tenho interesse em **hardware e interação com o mundo real**: projetos com **ESP32 e sensores**
 - 👁️ Venho explorando **visão computacional com OpenCV e MediaPipe**, unindo programação e percepção visual
@@ -77,7 +58,7 @@ const kaike = {
 
 ## 03 — 🛠️ Tecnologias
 
-Domino as tecnologias abaixo, organizadas em cinco frentes — do navegador ao servidor:
+Tenho domínio das tecnologias abaixo, organizadas em cinco frentes:
 
 **Nos meus projetos atuais:**
 
