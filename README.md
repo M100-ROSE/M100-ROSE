@@ -79,7 +79,9 @@ Domínio das tecnologias abaixo, em cinco frentes; hardware, visão computaciona
 
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+<img src="https://img.shields.io/badge/Sensores-0EA5A4?style=for-the-badge&amp;logoColor=white" alt="Sensores" />
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+<img src="https://img.shields.io/badge/MediaPipe-0EA5A4?style=for-the-badge&amp;logoColor=white" alt="MediaPipe" />
 
 Também trabalho com **sensores** (ESP32) e **MediaPipe**, junto com OpenCV, em projetos de visão computacional.
 
