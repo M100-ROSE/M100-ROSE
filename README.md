@@ -101,7 +101,19 @@ Atuo em três frentes:
 - **Hardware e sistemas embarcados.** Desenvolvo projetos com ESP32, sensores e Arduino, programados em C/C++.
 - **Visão computacional.** Uso Python, OpenCV e MediaPipe para detectar e interpretar imagens, aproximando o código do mundo físico.
 
-## 04 — 🌱 Fora do código
+## 04 — Estudos
+
+<p align="center"><i>"Não são admitidos ignorantes em geometria." — Academia de Platão</i></p>
+
+Além do curso técnico, estudo por conta própria Física, Astronomia e Química, numa procura constante por entender como os fenômenos e os princípios que os regem funcionam. Não me contento com as disciplinas escolares: busco relacionar conceitos entre áreas, observar regularidades e ir além do que já foi explicado, porque cada resposta costuma abrir uma nova pergunta.
+
+Na matemática olímpica, esse interesse aparece no gosto por problemas mais difíceis, que exigem raciocínio paciente e persistência até encontrar um caminho. São exercícios que pedem mais do que aplicar uma fórmula — exigem pensar, testar ideias e voltar atrás quando um caminho não funciona.
+
+Essa procura constante pelos estudos continua se renovando: aprender um conceito leva a outro, e entender um fenômeno leva a querer compreender o próximo. É uma curiosidade que não se encerra na sala de aula, mas que acompanha a forma como estudo e encaro o que ainda não sei.
+
+<p align="center"><i>sapere aude</i></p>
+
+## 05 — 🌱 Fora do código
 
 <div align="center">
   <img src="assets/music-rotate.svg" width="700" alt="Carrossel giratório de discos: Sabrina Carpenter — Man's Best Friend, Fruitcake e Short n' Sweet; Young Miko — WASSUP, BnB e Chulo, Pt. 2; Baco Exu do Blues — Bluesman, Quantas Vezes Você Já Foi Amado?, Tardes Que Nunca Acabam e A Última Noite; Carol Biazin — Ligações de Alma e Um Pouco; Frank Ocean — Blonde e Channel Orange; Billie Eilish — Happier Than Ever e HIT ME HARD AND SOFT; Kendrick Lamar — DAMN." />
@@ -109,7 +121,7 @@ Atuo em três frentes:
 
 <p align="center"><i>Minha seleção atual — girando sem parar 🎵</i></p>
 
-## 05 — 📫 Contato
+## 06 — 📫 Contato
 
 Estou aberto a conversas sobre desenvolvimento web, hardware com ESP32, visão computacional e novos projetos.
 
