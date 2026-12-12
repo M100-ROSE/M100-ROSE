@@ -1,20 +1,21 @@
 <!--
   Design inspirado nos repositórios favoritados (@M100-ROSE):
-  seções numeradas (Sharann-del), <details>/WidgetBox/contador (DIMFLIX),
-  widget de discos (arkk200/record-rotate) e tabelas (browser-use/jev-ultrafast).
+  seções numeradas (Sharann-del) e cabeçalho em HTML.
+  Música: widget local autocontido na pasta assets/, sem serviços externos de perfil.
 -->
 
-# Kaike Guerlinguer
-
-*Estudante de Desenvolvimento de Sistemas — Ponta Grossa, Paraná*
+<div align="center">
+  <h1>Kaike Guerlinguer</h1>
+  <p><i>Estudante de Desenvolvimento de Sistemas — Ponta Grossa, Paraná</i></p>
+</div>
 
 Sou o Kaike, tenho 15 anos e estudo no Colégio Estadual Presidente Kennedy, onde faço o Ensino Médio integrado ao curso técnico. Meu primeiro contato com programação foi aos nove anos; desde então, concentro nela meus estudos e projetos — de páginas web a circuitos com ESP32.
 
 Fora do técnico, escrevo o **M-1000**, um caderno pessoal onde anoto o que estudo sobre astronomia, matemática, física e química — e também o que ouço e assisto pelo caminho, de discos de música a filmes de ficção científica.
 
-*E-mail: [kaikeguerlinguer@gmail.com](mailto:kaikeguerlinguer@gmail.com) · GitHub: [@M100-ROSE](https://github.com/M100-ROSE)*
+<p align="center"><i>E-mail: <a href="mailto:kaikeguerlinguer@gmail.com">kaikeguerlinguer@gmail.com</a> · GitHub: <a href="https://github.com/M100-ROSE">@M100-ROSE</a></i></p>
 
----
+<hr />
 
 ## 01 — Sobre mim
 
@@ -296,44 +297,13 @@ Atuo em três frentes:
 - 🎵 **Música** — discos inteiros atravessam sessões de cálculo e de código
 - 🎬 **Filmes & séries** — ficção científica como desculpa para pensar em relatividade, viagens no tempo e o que significa ser curioso
 
-<p align="center">
-  <img src="https://record-rotate.arkk200.workers.dev/?width=900&amp;title=on&amp;albums=Sabrina%20Carpenter%3AMan%27s%20Best%20Friend%2CSabrina%20Carpenter%3AFruitcake%2CSabrina%20Carpenter%3AShort%20n%27%20Sweet%2CFrank%20Ocean%3ABlonde%2CFrank%20Ocean%3AChannel%20Orange%2CBillie%20Eilish%3AHappier%20Than%20Ever%2CBillie%20Eilish%3AHIT%20ME%20HARD%20AND%20SOFT" width="700" alt="Sabrina Carpenter: Man's Best Friend, Fruitcake (EP) e Short n' Sweet; Frank Ocean: Blonde e Channel Orange; Billie Eilish: Happier Than Ever e HIT ME HARD AND SOFT" />
-</p>
-
-<p align="center">
-  <img src="https://record-rotate.arkk200.workers.dev/?width=900&amp;title=on&amp;albums=Baco%20Exu%20do%20Blues%3ABluesman%2CBaco%20Exu%20do%20Blues%3AQuantas%20Vezes%20Voc%C3%AA%20J%C3%A1%20Foi%20Amado%3F%2CBaco%20Exu%20do%20Blues%3ATardes%20Que%20Nunca%20Acabam%2CBaco%20Exu%20do%20Blues%3A%C3%9Altima%20Noite%2CCarol%20Biazin%3ALiga%C3%A7%C3%B5es%20de%20Alma%2CCarol%20Biazin%3AUm%20Pouco%2CKendrick%20Lamar%3ADAMN." width="700" alt="Baco Exu do Blues: Bluesman, Quantas Vezes Você Já Foi Amado?, Tardes Que Nunca Acabam e A Última Noite; Carol Biazin: Ligações de Alma e Um Pouco; Kendrick Lamar: DAMN." />
-</p>
-
-<p align="center">
-  <img src="https://record-rotate.arkk200.workers.dev/?width=460&amp;title=on&amp;albums=Young%20Miko%3Aatt." width="460" alt="Young Miko: att." />
-</p>
+<div align="center">
+  <img src="assets/music-rotate.svg" width="700" alt="Carrossel giratório de discos: Sabrina Carpenter — Man's Best Friend, Fruitcake e Short n' Sweet; Young Miko — WASSUP, BnB e Chulo, Pt. 2; Baco Exu do Blues — Bluesman, Quantas Vezes Você Já Foi Amado?, Tardes Que Nunca Acabam e A Última Noite; Carol Biazin — Ligações de Alma e Um Pouco; Frank Ocean — Blonde e Channel Orange; Billie Eilish — Happier Than Ever e HIT ME HARD AND SOFT; Kendrick Lamar — DAMN." />
+</div>
 
 <p align="center"><i>Minha seleção atual — girando sem parar 🎵</i></p>
 
-## 06 — 📊 Estatísticas
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=M100-ROSE&amp;label=Profile%20views&amp;color=722F37&amp;style=flat-square" alt="Visualizações do perfil" />
-</div>
-
-<p align="center">
-  <a href="https://github.com/Jurredr/github-widgetbox"><img src="https://github-widgetbox.vercel.app/api/profile?username=M100-ROSE&amp;data=followers,repositories,stars,commits&amp;theme=dark" alt="GitHub WidgetBox" /></a>
-</p>
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=M100-ROSE&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=C1666B&text_color=E6EDF3&icon_color=58A6FF&border_color=722F37" alt="Estatísticas do GitHub"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M100-ROSE&layout=compact&langs_count=7&bg_color=0D1117&title_color=C1666B&text_color=E6EDF3&border_color=722F37" alt="Linguagens mais utilizadas"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=M100-ROSE&background=0D1117&border=722F37&stroke=722F37&ring=C1666B&fire=58A6FF&currStreakLabel=C1666B&sideLabels=C1666B&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="Sequência de contribuições" />
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/9E3B47/M100-ROSE" width="97%" alt="Gráfico de contribuições" />
-</p>
-
-## 07 — 📫 Contato
+## 06 — 📫 Contato
 
 Estou aberto a conversas sobre desenvolvimento web, hardware com ESP32, visão computacional e novos projetos.
 
@@ -348,7 +318,7 @@ Estou aberto a conversas sobre desenvolvimento web, hardware com ESP32, visão c
   <img src="https://img.shields.io/badge/INSTAGRAM-0d1117?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" />
 </p>
 
----
+<hr />
 
 <p align="center">
   <i>"Escrevo como quem estuda: tentando, errando, voltando atrás e explicando do jeito que eu gostaria que alguém tivesse me explicado."</i>
