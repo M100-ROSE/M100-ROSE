@@ -297,15 +297,23 @@ Atuo em três frentes:
 - 🎬 **Filmes & séries** — ficção científica como desculpa para pensar em relatividade, viagens no tempo e o que significa ser curioso
 
 <p align="center">
-  <img src="https://record-rotate.arkk200.workers.dev/?width=900&amp;title=on&amp;albums=Daft%20Punk%3ADiscovery%2CRadiohead%3AKid%20A%2CRadiohead%3AIn%20Rainbows%2CDaft%20Punk%3ARandom%20Access%20Memories%2CBeyonc%C3%A9%3ABeyonc%C3%A9" width="700" alt="Álbuns que marcaram a era digital" />
+  <img src="https://record-rotate.arkk200.workers.dev/?width=900&amp;title=on&amp;albums=Sabrina%20Carpenter%3AMan%27s%20Best%20Friend%2CSabrina%20Carpenter%3AFruitcake%2CSabrina%20Carpenter%3AShort%20n%27%20Sweet%2CFrank%20Ocean%3ABlonde%2CFrank%20Ocean%3AChannel%20Orange%2CBillie%20Eilish%3AHappier%20Than%20Ever%2CBillie%20Eilish%3AHIT%20ME%20HARD%20AND%20SOFT" width="700" alt="Sabrina Carpenter: Man's Best Friend, Fruitcake (EP) e Short n' Sweet; Frank Ocean: Blonde e Channel Orange; Billie Eilish: Happier Than Ever e HIT ME HARD AND SOFT" />
 </p>
 
-<p align="center"><i>Álbuns que marcaram a era digital — tema do meu blog M-1000 🎵</i></p>
+<p align="center">
+  <img src="https://record-rotate.arkk200.workers.dev/?width=900&amp;title=on&amp;albums=Baco%20Exu%20do%20Blues%3ABluesman%2CBaco%20Exu%20do%20Blues%3AQuantas%20Vezes%20Voc%C3%AA%20J%C3%A1%20Foi%20Amado%3F%2CBaco%20Exu%20do%20Blues%3ATardes%20Que%20Nunca%20Acabam%2CBaco%20Exu%20do%20Blues%3A%C3%9Altima%20Noite%2CCarol%20Biazin%3ALiga%C3%A7%C3%B5es%20de%20Alma%2CCarol%20Biazin%3AUm%20Pouco%2CKendrick%20Lamar%3ADAMN." width="700" alt="Baco Exu do Blues: Bluesman, Quantas Vezes Você Já Foi Amado?, Tardes Que Nunca Acabam e A Última Noite; Carol Biazin: Ligações de Alma e Um Pouco; Kendrick Lamar: DAMN." />
+</p>
+
+<p align="center">
+  <img src="https://record-rotate.arkk200.workers.dev/?width=460&amp;title=on&amp;albums=Young%20Miko%3Aatt." width="460" alt="Young Miko: att." />
+</p>
+
+<p align="center"><i>Minha seleção atual — girando sem parar 🎵</i></p>
 
 ## 06 — 📊 Estatísticas
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=M100-ROSE&amp;label=Profile%20views&amp;color=58A6FF&amp;style=flat-square" alt="Visualizações do perfil" />
+  <img src="https://komarev.com/ghpvc/?username=M100-ROSE&amp;label=Profile%20views&amp;color=722F37&amp;style=flat-square" alt="Visualizações do perfil" />
 </div>
 
 <p align="center">
@@ -313,16 +321,16 @@ Atuo em três frentes:
 </p>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=M100-ROSE&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M100-ROSE&layout=compact&langs_count=7&theme=radical"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=M100-ROSE&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=C1666B&text_color=E6EDF3&icon_color=58A6FF&border_color=722F37" alt="Estatísticas do GitHub"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M100-ROSE&layout=compact&langs_count=7&bg_color=0D1117&title_color=C1666B&text_color=E6EDF3&border_color=722F37" alt="Linguagens mais utilizadas"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=M100-ROSE&theme=radical&hide_border=false" alt="Sequência de contribuições" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=M100-ROSE&background=0D1117&border=722F37&stroke=722F37&ring=C1666B&fire=58A6FF&currStreakLabel=C1666B&sideLabels=C1666B&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="Sequência de contribuições" />
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/58A6FF/M100-ROSE" width="97%" alt="Gráfico de contribuições" />
+  <img src="https://ghchart.rshah.org/9E3B47/M100-ROSE" width="97%" alt="Gráfico de contribuições" />
 </p>
 
 ## 07 — 📫 Contato
